@@ -17,6 +17,9 @@ BSI.IT.8.C2 Change Approvals CAB/
     BSI.IT.8.C2 Change Approvals CAB - CPA Testing 2026.docx
     C2_CPA_Evidence/   00 Evidence Index, E01 key report, E02 analysis & testing workbook,
                        E03 Test Plan extract, E04–E13 weekly CAB extracts (Apr–Aug 2026), E14 Standard
+      Samples/Original sample (10 weeks)/     W01–W10 one file per CAB week (changes, A1–A3, E01 records)
+      Samples/Additional sample (8 weeks)/    W11–W18
+      Requested evidence (pending from management)/   expected-evidence list; save received files here
 BSI.IT.8.C5 Post Implementation Review/
   WP2 BSI.IT.8.C5 Post Implementation Review 2026.xlsm
   BSI.IT.8.C5 Tracker - Pending Items and Samples Requested 2026.xlsx
@@ -27,10 +30,13 @@ BSI.IT.8.C5 Post Implementation Review/
     BSI.IT.8.C5 Post Implementation Review - CPA Testing 2026.docx
     C5_CPA_Evidence/   00 Evidence Index, E01 key report, E02 analysis & testing workbook,
                        E03 As-Needed Sampling Calculator, E04 Test Plan extract, E05 Standard
+      Samples/        S01–S45 one file per sample (A1–A4 results, E01 record with work notes)
+      Requested evidence (pending from management)/   expected-evidence list; save received files here
 ```
 
 - **WP2 workbooks** are the 2025 FV templates (same macros, buttons, dropdowns and formulas) with the 2026 data: Control Metadata (statement, Hybrid, frequency, test date, year 2026), CDA answers Q1–Q7 with comments and walkthrough, CPA procedure, sampling, rating (Weak, proposed) and every sampled item with attributes A1–A3/A4. Status is *CDA Ready for Review* / *CPA in progress*. Excel recalculates on open. Prepared-by, reviewer and walkthrough details are placeholders to complete.
-- **00 Evidence Index** (one per evidence folder): file, description, source and where each evidence item is used (CDA question / CPA step).
+- **00 Evidence Index** (one per evidence folder): every file, including each sample file, with description, source and where it is used (CDA question / CPA step).
+- **Sample files** are referenced row by row in the WP2 CPA tab (Supporting Evidence column), e.g. `CPA/C5_CPA_Evidence/Samples/S08 CHG002789033 - Evidence requested.xlsx`.
 - **Tracker** (one per control): Summary, Open items (OI-1…OI-8), Samples requested (C2: 12 exception changes; C5: 12 evidence requests + 23 potential exceptions), Follow-up log. Requested 12/02/2026, due 12/09/2026 (5 business days); the Status column has a dropdown.
 
 ## Results summary

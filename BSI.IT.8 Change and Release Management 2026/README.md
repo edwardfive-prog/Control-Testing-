@@ -44,7 +44,9 @@ BSI.IT.8.C5 Post Implementation Review/
 | Control | CDA | Population / sample | CPA (proposed) |
 |---|---|---|---|
 | BSI.IT.8.C2 Change Approvals CAB (Weekly, Hybrid, Key, IRR Moderate) | Satisfactory | 307 in-scope changes in 27 CAB weeks; random 10 weeks (79 changes) + additional 8 weeks (108 changes) | **Weak** – 1 exception in original sample (CHG002521860) and 5 in additional sample: CAB approval recorded after the change's Actual start date. 8 of 307 in the full population. Pending management response. |
-| BSI.IT.8.C5 Post Implementation Review (In every operation, Hybrid, Key, IRR Moderate) | Satisfactory (significant observation: automatic closure) | 309 in-scope closed changes; random 45 (As-Needed Sampling Calculator) | **Partially completed – Weak (proposed)**: 10 Pass, 23 potential exceptions (ticket closed by "System – Closed for inactivity" with no Change Management PIR), 12 evidence requested. |
+| BSI.IT.8.C5 Post Implementation Review (In every operation, Hybrid, Key, IRR Moderate) | Satisfactory (significant observation: automatic closure) | 309 in-scope closed changes; random 45 (As-Needed Sampling Calculator) | **Weak (proposed)** – updated 12/07/2026 after management evidence of 12/04/2026: 17 Pass (7 Deployment samples evidenced on RLSE tickets), 5 exceptions after review (S09, S11, S18, S35, S39 – no Change Management PIR before "System – Closed for inactivity"; evidence produced after the fact), 18 potential exceptions and 5 evidence requests without response (due 12/09/2026). Cannot be Satisfactory: >2 exceptions in 45 (Procedure 4.4.8.2). |
+
+Management evidence received 12/04/2026 (C5 only) is saved in `CPA/C5_CPA_Evidence/Requested evidence (pending from management)/Received 12-04-2026/` (one folder per sample, plus the WP2 returned with SME comments); review in the CPA document section *Update 12/07/2026* and E02 tab *Update 12-07-2026*. No new evidence was received for C2.
 
 Main open items (full lists in each CPA document and in E02 tab *Open items*):
 
